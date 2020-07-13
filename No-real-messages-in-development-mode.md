@@ -19,6 +19,6 @@ There is a minimal possibility to run this bot in your laptop and receive messag
 - Deploy you bot in some server (heroku)
 - Register it in telegram
 - Chat with it
-- Save the message.chat.id (sending to the log all the body sent by telegram). Line 13 /../telegram-bot-starter/endpoints/IncomingNewMessageEndpoint.js
+- Save the message.chat.id (sending to the log all the [body](https://github.com/jrichardsz/telegram-bot-starter/wiki/newMessage-real-body-sent-by-telegram) sent by telegram). Line 13 /../telegram-bot-starter/endpoints/IncomingNewMessageEndpoint.js
 - Hardcode  the chat id in the line 25: /../telegram-bot-starter/common/TelegramBotActions.js
 - npm run start (in another shell because probably **BOT_MODE** has a 'development' value)
